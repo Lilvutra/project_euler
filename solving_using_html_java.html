@@ -1,0 +1,19 @@
+<!doctype html>
+<head>
+  <title>Project Euler Problem 1</title>
+</head>
+<body>
+  <p id="output"></p>
+  <script>
+    var T = 1000;
+    function calcN(f) {
+      var n = Math.floor((T-1) / f);
+      return f/2*(n**2 + n);
+    }
+    var sum = calcN(3) + calcN(5) - calcN(15);
+    var out = document.getElementById("output");
+    out.textContent = "Solution: " + sum;
+  </script>
+</body>
+
+
